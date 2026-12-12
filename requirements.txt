@@ -1,0 +1,9 @@
+tensorflow>=2.16,<3
+streamlit>=1.46
+plotly>=5.20
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+# optional: notebook + tests
+jupyter
+pytest
