@@ -1,0 +1,87 @@
+{
+  "splits": {
+    "train": {
+      "hours": 17841,
+      "mse_mean": 0.05381322279572487,
+      "mse_median": 0.01936763897538185,
+      "mse_p95": 0.2243075966835022,
+      "mse_p99": 0.46711787581443787,
+      "ann_flagged": 203,
+      "ann_flagged_pct": 1.1378285970517348,
+      "baseline_flagged": 299,
+      "baseline_flagged_pct": 1.6759150271845749
+    },
+    "validation": {
+      "hours": 8687,
+      "mse_mean": 0.053371526300907135,
+      "mse_median": 0.02112719789147377,
+      "mse_p95": 0.21322321891784668,
+      "mse_p99": 0.4432694613933563,
+      "ann_flagged": 87,
+      "ann_flagged_pct": 1.0014964890065614,
+      "baseline_flagged": 87,
+      "baseline_flagged_pct": 1.0014964890065614
+    },
+    "test": {
+      "hours": 7623,
+      "mse_mean": 0.05114957317709923,
+      "mse_median": 0.02099543996155262,
+      "mse_p95": 0.194682776927948,
+      "mse_p99": 0.45679205656051636,
+      "ann_flagged": 81,
+      "ann_flagged_pct": 1.062573789846517,
+      "baseline_flagged": 104,
+      "baseline_flagged_pct": 1.3642922733831826
+    }
+  },
+  "test_comparison": {
+    "ann_only": 28,
+    "baseline_only": 51,
+    "both": 53,
+    "jaccard_overlap": 0.4015151515151515,
+    "pca6_mse_mean_test": 0.21302530169487,
+    "ann_mse_mean_test": 0.05114957317709923,
+    "mean_predictor_mse_test_(scaled units)": 0.8485509157180786,
+    "ann_vs_numpy_backend_max_abs_diff": 0.0
+  },
+  "test_flagged_pct_by_month": {
+    "1": 1.1560693641618496,
+    "2": 1.488095238095238,
+    "3": 0.8450704225352111,
+    "4": 0.4166666666666667,
+    "5": 0.2688172043010753,
+    "6": 0.8333333333333334,
+    "7": 2.4193548387096775,
+    "8": 0.8025682182985553,
+    "9": 0.631911532385466,
+    "10": 1.478494623655914,
+    "11": 1.288244766505636
+  },
+  "training": {
+    "epochs_run": 205,
+    "best_epoch": 193,
+    "final_train_loss": 0.04534806311130524,
+    "best_val_loss": 0.04637417569756508,
+    "seconds_total": 86.2
+  },
+  "threshold": {
+    "ann": 0.4432694613933563,
+    "baseline_abs_robust_z": 9.548646047255271,
+    "rule": "99th percentile of validation reconstruction error"
+  },
+  "test_main_driver_counts": {
+    "heater_wh": 31,
+    "reactive_power_mean": 21,
+    "voltage_mean": 11,
+    "dow_cos": 8,
+    "hour_sin": 5,
+    "unmetered_wh": 3,
+    "hour_cos": 2
+  },
+  "test_category_counts": {
+    "Unusual appliance-circuit usage": 34,
+    "Unusually high demand": 21,
+    "Unusual timing of usage": 15,
+    "Supply voltage irregularity": 11
+  }
+}

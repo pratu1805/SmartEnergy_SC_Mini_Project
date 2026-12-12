@@ -1,0 +1,82 @@
+timestamp,active_power_kw,energy_kwh,voltage_v,reconstruction_error,threshold,is_anomaly,baseline_robust_z,baseline_is_anomaly,main_driver,power_vs_expected,expected_power_kw,severity,category,split
+2010-07-04 03:00:00,1.72407,1.72407,238.46167,3.55226,0.44327,True,12.20650,True,reactive_power_mean,above,0.63359,8.01376,Unusually high demand,test
+2010-04-25 03:00:00,1.65073,1.65073,242.21000,2.02773,0.44327,True,11.57290,True,reactive_power_mean,above,0.65854,4.57449,Unusually high demand,test
+2010-07-02 03:00:00,1.61220,1.61220,239.83417,1.97619,0.44327,True,20.50228,True,reactive_power_mean,above,1.11854,4.45822,Unusually high demand,test
+2010-02-09 03:00:00,1.50200,1.50200,244.16917,1.52405,0.44327,True,18.77971,True,reactive_power_mean,above,0.73795,3.43821,Unusually high demand,test
+2010-07-04 04:00:00,1.63067,1.63067,238.82533,1.50800,0.44327,True,11.56161,True,reactive_power_mean,above,0.68875,3.40199,Unusually high demand,test
+2010-03-30 05:00:00,1.20800,1.20800,241.99600,1.50071,0.44327,True,11.76962,True,reactive_power_mean,above,0.29483,3.38556,Unusually high demand,test
+2010-11-02 04:00:00,1.42773,1.42773,249.70283,1.35097,0.44327,True,14.77503,True,reactive_power_mean,above,0.93802,3.04775,Unusually high demand,test
+2010-07-22 02:00:00,1.46247,1.46247,240.76317,1.20341,0.44327,True,17.70991,True,reactive_power_mean,above,0.68285,2.71485,Unusually high demand,test
+2010-07-22 03:00:00,1.40410,1.40410,240.61983,1.14834,0.44327,True,17.24940,True,reactive_power_mean,above,0.44432,2.59061,Unusually high demand,test
+2010-02-04 03:00:00,1.42473,1.42473,243.49800,1.14033,0.44327,True,17.57193,True,hour_cos,above,0.52749,2.57254,Unusual timing of usage,test
+2010-07-04 02:00:00,1.80903,1.80903,238.27600,1.07377,0.44327,True,11.24841,True,reactive_power_mean,above,1.06183,2.42239,Unusually high demand,test
+2010-02-09 04:00:00,1.49233,1.49233,243.79683,0.95368,0.44327,True,15.61863,True,hour_cos,above,0.79183,2.15146,Unusual timing of usage,test
+2010-07-15 02:00:00,1.25923,1.25923,237.98350,0.95113,0.44327,True,14.60037,True,reactive_power_mean,above,0.43857,2.14572,Unusually high demand,test
+2010-11-11 15:00:00,2.88950,2.88950,236.03983,0.93683,0.44327,True,6.99689,False,voltage_mean,above,2.72345,2.11346,Supply voltage irregularity,test
+2010-07-10 03:00:00,1.13483,1.13483,239.60733,0.93400,0.44327,True,7.11556,False,heater_wh,above,0.29086,2.10708,Unusual appliance-circuit usage,test
+2010-02-03 02:00:00,1.42010,1.42010,244.08883,0.91341,0.44327,True,17.06168,True,heater_wh,above,0.55630,2.06062,Unusual appliance-circuit usage,test
+2010-07-03 02:00:00,1.49093,1.49093,239.60150,0.91044,0.44327,True,8.84128,False,reactive_power_mean,above,0.83232,2.05391,Unusually high demand,test
+2010-01-27 03:00:00,1.30980,1.30980,243.46217,0.90166,0.44327,True,15.77537,True,heater_wh,above,0.40612,2.03412,Unusual appliance-circuit usage,test
+2010-02-26 07:00:00,2.11143,2.11143,240.67950,0.89408,0.44327,True,0.34974,False,dow_cos,above,1.80260,2.01700,Unusual timing of usage,test
+2010-06-06 00:00:00,2.77260,2.77260,240.95067,0.84628,0.44327,True,6.18332,False,voltage_mean,below,2.79924,1.90917,Supply voltage irregularity,test
+2010-08-06 03:00:00,1.22590,1.22590,241.21917,0.84435,0.44327,True,14.46391,True,heater_wh,above,0.34872,1.90483,Unusual appliance-circuit usage,test
+2010-01-27 02:00:00,1.39650,1.39650,242.42400,0.81264,0.44327,True,16.70060,True,heater_wh,above,0.57856,1.83329,Unusual appliance-circuit usage,test
+2010-01-28 02:00:00,1.45927,1.45927,244.24917,0.77802,0.44327,True,17.66095,True,heater_wh,above,0.70342,1.75518,Unusual appliance-circuit usage,test
+2010-02-21 14:00:00,4.63820,4.63820,239.15617,0.77596,0.44327,True,3.12435,False,voltage_mean,above,4.62969,1.75055,Supply voltage irregularity,test
+2010-06-05 23:00:00,3.24833,3.24833,239.33783,0.77088,0.44327,True,3.04257,False,voltage_mean,above,3.08184,1.73907,Supply voltage irregularity,test
+2010-07-23 03:00:00,1.24497,1.24497,238.63183,0.76180,0.44327,True,14.76194,True,reactive_power_mean,above,0.37193,1.71858,Unusually high demand,test
+2010-09-12 04:00:00,1.42883,1.42883,242.29317,0.75552,0.44327,True,9.79210,True,reactive_power_mean,above,1.06617,1.70443,Unusually high demand,test
+2010-07-23 01:00:00,1.26433,1.26433,237.46033,0.74822,0.44327,True,11.56458,True,heater_wh,above,0.41621,1.68795,Unusual appliance-circuit usage,test
+2010-06-02 02:00:00,1.10017,1.10017,241.09817,0.70532,0.44327,True,12.16659,True,heater_wh,above,0.33741,1.59117,Unusual appliance-circuit usage,test
+2010-11-11 14:00:00,1.72117,1.72117,235.22033,0.68217,0.44327,True,2.61778,False,voltage_mean,below,1.78328,1.53895,Supply voltage irregularity,test
+2010-02-04 02:00:00,1.40213,1.40213,242.93017,0.66820,0.44327,True,16.78679,True,heater_wh,above,0.64107,1.50743,Unusual appliance-circuit usage,test
+2010-01-29 08:00:00,3.77900,3.77900,240.12250,0.66480,0.44327,True,3.62403,False,dow_cos,above,3.64328,1.49977,Unusual timing of usage,test
+2010-08-11 01:00:00,1.13493,1.13493,239.18067,0.66237,0.44327,True,9.99198,True,heater_wh,above,0.42599,1.49429,Unusual appliance-circuit usage,test
+2010-09-12 03:00:00,2.23597,2.23597,241.56633,0.65963,0.44327,True,16.62928,True,reactive_power_mean,above,2.18254,1.48810,Unusually high demand,test
+2010-10-31 05:00:00,2.91030,2.91030,243.60733,0.65124,0.44327,True,21.81404,True,reactive_power_mean,above,2.64622,1.46918,Unusually high demand,test
+2010-06-16 02:00:00,1.31163,1.31163,241.75950,0.64186,0.44327,True,15.40210,True,reactive_power_mean,above,0.45667,1.44802,Unusually high demand,test
+2010-03-28 03:00:00,1.24070,1.24070,243.99650,0.63712,0.44327,True,8.03024,False,heater_wh,above,0.57252,1.43731,Unusual appliance-circuit usage,test
+2010-08-04 04:00:00,1.15493,1.15493,239.93983,0.63353,0.44327,True,11.21257,True,heater_wh,above,0.45709,1.42921,Unusual appliance-circuit usage,test
+2010-09-13 02:00:00,0.96833,0.96833,241.53683,0.63307,0.44327,True,10.14949,True,heater_wh,above,0.29840,1.42819,Unusual appliance-circuit usage,test
+2010-10-24 03:00:00,1.70443,1.70443,245.46733,0.63277,0.44327,True,12.03687,True,reactive_power_mean,above,1.18781,1.42750,Unusually high demand,test
+2010-07-28 02:00:00,0.70683,0.70683,240.38633,0.62790,0.44327,True,6.14845,False,reactive_power_mean,above,0.65759,1.41652,Unusually high demand,test
+2010-10-24 02:00:00,1.97040,1.97040,244.80067,0.62378,0.44327,True,12.46950,True,hour_sin,above,1.25251,1.40723,Unusual timing of usage,test
+2010-10-01 03:00:00,1.15397,1.15397,239.71450,0.61439,0.44327,True,13.33949,True,heater_wh,above,0.30737,1.38605,Unusual appliance-circuit usage,test
+2010-11-04 20:00:00,4.46260,4.46260,236.73933,0.59035,0.44327,True,2.06262,False,voltage_mean,above,4.18361,1.33180,Supply voltage irregularity,test
+2010-03-08 12:00:00,3.04247,3.04247,244.93667,0.58785,0.44327,True,2.61344,False,voltage_mean,below,3.08786,1.32617,Supply voltage irregularity,test
+2010-08-08 02:00:00,1.18263,1.18263,241.91800,0.58259,0.44327,True,6.50831,False,heater_wh,above,0.46529,1.31431,Unusual appliance-circuit usage,test
+2010-07-27 02:00:00,0.81013,0.81013,238.60400,0.57541,0.44327,True,7.72898,False,voltage_mean,above,0.73761,1.29811,Supply voltage irregularity,test
+2010-07-22 04:00:00,1.36827,1.36827,240.78117,0.57451,0.44327,True,13.99846,True,unmetered_wh,above,0.46035,1.29607,Unusual appliance-circuit usage,test
+2010-02-09 02:00:00,1.41590,1.41590,242.91533,0.56027,0.44327,True,16.99742,True,heater_wh,above,0.77014,1.26396,Unusual appliance-circuit usage,test
+2010-03-05 02:00:00,1.38710,1.38710,241.95483,0.55748,0.44327,True,16.55677,True,heater_wh,above,0.61385,1.25765,Unusual appliance-circuit usage,test
+2010-10-18 12:00:00,3.83643,3.83643,240.43700,0.55154,0.44327,True,3.56509,False,dow_cos,above,3.79951,1.24426,Unusual timing of usage,test
+2010-10-31 04:00:00,1.46650,1.46650,245.36717,0.54149,0.44327,True,10.12233,True,reactive_power_mean,above,0.81653,1.22158,Unusually high demand,test
+2010-11-18 03:00:00,1.01920,1.01920,241.63917,0.54097,0.44327,True,11.23292,True,heater_wh,above,0.15834,1.22041,Unusual appliance-circuit usage,test
+2010-05-03 04:00:00,1.09993,1.09993,239.81250,0.53452,0.44327,True,10.49433,True,heater_wh,above,0.43864,1.20586,Unusual appliance-circuit usage,test
+2010-04-25 02:00:00,1.93353,1.93353,243.01267,0.53339,0.44327,True,12.19053,True,hour_sin,above,1.25655,1.20330,Unusual timing of usage,test
+2010-02-25 02:00:00,1.08147,1.08147,242.17717,0.53212,0.44327,True,11.88047,True,heater_wh,above,0.32160,1.20044,Unusual appliance-circuit usage,test
+2010-11-11 12:00:00,1.87413,1.87413,236.90967,0.52728,0.44327,True,1.21308,False,dow_cos,above,1.51897,1.18953,Unusual timing of usage,test
+2010-10-26 11:00:00,3.01010,3.01010,245.20717,0.52274,0.44327,True,1.86967,False,voltage_mean,above,2.88875,1.17928,Supply voltage irregularity,test
+2010-07-17 02:00:00,1.01470,1.01470,239.67267,0.52156,0.44327,True,5.23752,False,heater_wh,above,0.39920,1.17662,Unusual appliance-circuit usage,test
+2010-05-11 02:00:00,1.45767,1.45767,245.28700,0.52081,0.44327,True,17.63647,True,hour_sin,above,1.02859,1.17493,Unusual timing of usage,test
+2010-10-28 18:00:00,1.31753,1.31753,244.72350,0.51107,0.44327,True,0.45232,False,dow_cos,above,1.16067,1.15294,Unusual timing of usage,test
+2010-07-23 04:00:00,1.11480,1.11480,238.90317,0.51074,0.44327,True,10.68847,True,reactive_power_mean,above,0.74228,1.15222,Unusually high demand,test
+2010-03-28 02:00:00,1.25850,1.25850,243.98150,0.49674,0.44327,True,7.08241,False,heater_wh,above,0.77792,1.12064,Unusual appliance-circuit usage,test
+2010-07-14 14:00:00,1.43867,1.43867,241.06783,0.49328,0.44327,True,1.99345,False,unmetered_wh,above,1.09080,1.11283,Unusual appliance-circuit usage,test
+2010-07-15 10:00:00,1.10267,1.10267,241.42367,0.49276,0.44327,True,-0.35077,False,dow_cos,above,0.86105,1.11166,Unusual timing of usage,test
+2010-08-10 01:00:00,1.24900,1.24900,241.20550,0.48428,0.44327,True,11.37823,True,heater_wh,above,0.82740,1.09251,Unusual appliance-circuit usage,test
+2010-03-08 15:00:00,3.96900,3.96900,242.91617,0.47978,0.44327,True,10.12228,True,dow_cos,above,3.86695,1.08236,Unusual timing of usage,test
+2010-01-29 01:00:00,1.37563,1.37563,240.28383,0.47685,0.44327,True,12.91721,True,heater_wh,above,0.76839,1.07577,Unusual appliance-circuit usage,test
+2010-06-04 01:00:00,1.35383,1.35383,240.69350,0.47438,0.44327,True,12.65227,True,heater_wh,above,0.85747,1.07018,Unusual appliance-circuit usage,test
+2010-01-26 02:00:00,1.14827,1.14827,243.57833,0.47238,0.44327,True,12.90254,True,heater_wh,above,0.51156,1.06568,Unusual appliance-circuit usage,test
+2010-10-31 06:00:00,1.93057,1.93057,244.42717,0.46836,0.44327,True,9.30178,False,voltage_mean,above,1.64037,1.05660,Supply voltage irregularity,test
+2010-06-03 03:00:00,1.00563,1.00563,240.99500,0.46756,0.44327,True,11.02085,True,heater_wh,above,0.21702,1.05480,Unusual appliance-circuit usage,test
+2010-01-29 02:00:00,1.42957,1.42957,244.03767,0.46661,0.44327,True,17.20653,True,heater_wh,above,0.91324,1.05267,Unusual appliance-circuit usage,test
+2010-04-30 04:00:00,1.04037,1.04037,239.47800,0.46450,0.44327,True,9.71645,True,heater_wh,above,0.36363,1.04789,Unusual appliance-circuit usage,test
+2010-02-10 01:00:00,1.38250,1.38250,241.55100,0.45956,0.44327,True,13.00066,True,heater_wh,above,0.82841,1.03675,Unusual appliance-circuit usage,test
+2010-11-08 03:00:00,1.01007,1.01007,240.68967,0.45854,0.44327,True,11.09015,True,heater_wh,above,0.23215,1.03446,Unusual appliance-circuit usage,test
+2010-11-06 15:00:00,1.88490,1.88490,235.01317,0.45711,0.44327,True,0.45865,False,unmetered_wh,above,1.64493,1.03123,Unusual appliance-circuit usage,test
+2010-01-08 19:00:00,2.51463,2.51463,241.65783,0.45566,0.44327,True,0.84019,False,dow_cos,below,2.61612,1.02795,Unusual timing of usage,test
+2010-09-12 02:00:00,2.27410,2.27410,240.19617,0.45411,0.44327,True,14.76766,True,hour_sin,above,2.15331,1.02445,Unusual timing of usage,test
+2010-10-23 23:00:00,2.10800,2.10800,244.87383,0.45017,0.44327,True,1.60411,False,voltage_mean,above,2.00254,1.01558,Supply voltage irregularity,test
+2010-10-24 00:00:00,1.71887,1.71887,243.41033,0.44425,0.44327,True,3.30741,False,hour_sin,above,1.48228,1.00220,Unusual timing of usage,test

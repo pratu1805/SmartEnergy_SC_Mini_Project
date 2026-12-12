@@ -1,0 +1,103 @@
+{
+  "test_cases": [
+    {
+      "case": "1. Normal consumption (real hour)",
+      "timestamp": "2010-11-05 19:00:00",
+      "active_power_kw": 1.766,
+      "reconstruction_error": 0.0261,
+      "threshold": 0.4433,
+      "flagged": false
+    },
+    {
+      "case": "2. Unusually high consumption (real 3 am hour, all loads x10)",
+      "timestamp": "2010-02-05 03:00:00",
+      "active_power_kw_before": 0.404,
+      "active_power_kw_after": 4.042,
+      "reconstruction_error": 3.6342,
+      "threshold": 0.4433,
+      "flagged": true,
+      "category": "Unusual timing of usage",
+      "also_flagged_by_baseline": true,
+      "observed_limitation": {
+        "description": "real evening hour with every load scaled x4 (consistent pattern, ~7 kW, above the dataset maximum)",
+        "reconstruction_error": 0.2836,
+        "flagged_by_autoencoder": false,
+        "flagged_by_baseline": false
+      }
+    },
+    {
+      "case": "3. Unusual pattern (real 3 am hour with heater/kitchen load at peak level)",
+      "timestamp": "2010-02-05 03:00:00",
+      "active_power_kw_before": 0.404,
+      "active_power_kw_after": 1.604,
+      "error_before": 0.0086,
+      "error_after": 0.5367,
+      "threshold": 0.4433,
+      "flagged": true,
+      "category": "Unusual timing of usage"
+    }
+  ],
+  "sensitivity_sweep": {
+    "n_hours": 500,
+    "pct_flagged_after_scaling_load_autoencoder": {
+      "x1": 0.0,
+      "x1.5": 3.6,
+      "x2": 19.8,
+      "x3": 53.6,
+      "x5": 80.0
+    },
+    "pct_flagged_after_scaling_load_baseline": {
+      "x1": 0.4,
+      "x1.5": 2.2,
+      "x2": 4.2,
+      "x3": 13.4,
+      "x5": 38.6
+    },
+    "note": "synthetic perturbation of real normal hours - a sensitivity check, NOT accuracy"
+  },
+  "invalid_input_handling": {
+    "empty file": {
+      "message": "The uploaded file is empty.",
+      "handled": true
+    },
+    "header only": {
+      "message": "The uploaded file is empty.",
+      "handled": true
+    },
+    "missing columns": {
+      "message": "Unrecognised file. Upload either (a) a raw UCI file with columns Date, Time, Global_active_power, Global_reactive_power, Voltage, Global_intensity, Sub_metering",
+      "handled": true
+    },
+    "bad timestamps": {
+      "message": "No valid timestamps found. Date must be dd/mm/yyyy and Time hh:mm:ss.",
+      "handled": true
+    },
+    "all values missing ('?')": {
+      "message": "No hour has at least 45 valid minute readings.",
+      "handled": true
+    },
+    "processed file missing a feature": {
+      "message": "Missing feature column(s): active_power_max, reactive_power_mean, voltage_mean, intensity_mean, kitchen_wh, laundry_wh, heater_wh, unmetered_wh, hour_sin, hour_",
+      "handled": true
+    }
+  },
+  "invalid_values_handling": {
+    "invalid_values_set_to_nan": 2,
+    "handled": true
+  },
+  "raw_vs_training_preprocessing": {
+    "hours": 240,
+    "max_abs_feature_diff_vs_training_features": 4.596215561591954e-06,
+    "identical_flags": true
+  },
+  "keras_vs_numpy": {
+    "backend_used": "keras",
+    "max_abs_diff_keras_vs_numpy": 0.0
+  },
+  "streamlit_app_pages": {
+    "Dashboard": "ok",
+    "Consumption Analysis": "ok",
+    "Anomaly Detection": "ok",
+    "Insights": "ok"
+  }
+}
